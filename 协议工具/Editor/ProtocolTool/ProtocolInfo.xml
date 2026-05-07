@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<messages>
+	<enum name = "E_PLAYER_TYPE" namespace = "GamePlayer">
+		<field name = "Main">1</field>
+		<field name = "Other"/>
+		</enum>
+	<enum name = "E_MONSTER_TYPE" namespace = "GameMonster">			
+		<field name = "Goblin">1</field>
+		<field name = "Boss">99</field>
+	</enum>
+	<data name ="PlayerData" namespace = "GamePlayer">
+		<field type="int" name="id"/>
+		<field type="string" name="name"/>
+		<field type="float" name="atk"/>
+		<field type="long" name="lev"/>
+		<field type="array" data="int" name="arrays"/>
+		<field type="list" T="int" name="list"/>
+		<field type="dic" TKey="int" TValue="string" name="dic"/>
+	</data>
+	<message id="1001" name="PlayerMsg" namespace="GamePlayer">
+		<field type="int" name="PlayerId"/>
+		<field type="PlayerData" name="data"/>
+	</message>
+	<message id="2001" name="HeartMsg" namespace="GameSystem"/>
+</messages>
+
+
